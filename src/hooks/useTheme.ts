@@ -5,14 +5,14 @@ export type Theme = 'light' | 'dark';
 const STORAGE_KEY = 'sy-portfolio-theme';
 
 function getInitialTheme(): Theme {
-  if (typeof window === 'undefined') return 'light';
+  if (typeof window === 'undefined') return 'dark';
   try {
     const saved = window.localStorage.getItem(STORAGE_KEY);
-    if (saved === 'dark' || saved === 'light') return saved;
+    if (saved === 'light' || saved === 'dark') return saved;
   } catch {
     // Ignore storage access errors in restricted contexts
   }
-  return 'light';
+  return 'dark';
 }
 
 export function useTheme() {

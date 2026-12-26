@@ -25,7 +25,7 @@ A warm, editorial-style developer portfolio built to feel deliberate, readable, 
 
 ### Highlights
 
-- **Intentional Visual Identity** — Light warm-cream default theme paired with muted olive green and terracotta accents, plus a persistent dark mode.
+- **Intentional Visual Identity** — Dark editorial default theme (`#20221F`) paired with muted olive green (`#A9B89C`) and terracotta (`#C98265`) accents, plus a persistent light mode toggle.
 - **Refined Typography System** — `Space Grotesk` display headings, `Manrope` body & UI, `IBM Plex Mono` metadata/indices, and selective `Instrument Serif italic` accents.
 - **Motion with Restraint** — Scroll-progress hairline, gliding active nav indicator, calm viewport reveals, and full `prefers-reduced-motion` support.
 - **Accessible & Responsive** — Semantic HTML landmarks, keyboard skip link, modal focus trapping, `aria-labelledby` wiring, 44px mobile touch targets, and fluid layouts from `360px` to `1920px`.
@@ -61,14 +61,14 @@ A warm, editorial-style developer portfolio built to feel deliberate, readable, 
 
 ### Color Palette
 
-| Token | Light (Default) | Dark | Role |
+| Token | Dark (Default) | Light | Role |
 | :--- | :---: | :---: | :--- |
-| Background | `#F4F0E7` | `#20221F` | Primary canvas |
-| Surface | `#EAE5DA` | `#2B2E29` | Cards, panels & secondary bands |
-| Text | `#252821` | `#F4F0E7` | Primary foreground |
-| Accent | `#52634F` | `#A9B89C` | Muted olive green interactive accent |
-| Highlight | `#B96E50` | `#C98265` | Terracotta numbers & subtle accents |
-| Border | `#D8D2C6` | `#3B3F38` | Architectural hairlines |
+| Background | `#20221F` | `#F4F0E7` | Primary canvas |
+| Surface | `#2B2E29` | `#EAE5DA` | Cards, panels & secondary bands |
+| Text | `#F4F0E7` | `#252821` | Primary foreground |
+| Accent | `#A9B89C` | `#52634F` | Muted olive green interactive accent |
+| Highlight | `#C98265` | `#B96E50` | Terracotta numbers & subtle accents |
+| Border | `#3B3F38` | `#D8D2C6` | Architectural hairlines |
 
 ### Typography
 

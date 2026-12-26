@@ -10,7 +10,7 @@
     />
     <meta name="author" content="Shobhit Yadav" />
     <meta name="robots" content="index, follow" />
-    <meta name="color-scheme" content="light dark" />
+    <meta name="color-scheme" content="dark light" />
     <meta name="theme-color" content="#F4F0E7" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#20221F" media="(prefers-color-scheme: dark)" />
 
@@ -81,18 +81,18 @@
       }
     </script>
 
-    <!-- Prevent theme flash — Light is the default -->
+    <!-- Prevent theme flash — Dark is the default -->
     <script>
       (function () {
         try {
           var saved = localStorage.getItem('sy-portfolio-theme');
-          if (saved === 'dark') {
-            document.documentElement.classList.add('dark');
-          } else {
+          if (saved === 'light') {
             document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
           }
         } catch (e) {
-          document.documentElement.classList.remove('dark');
+          document.documentElement.classList.add('dark');
         }
       })();
     </script>
