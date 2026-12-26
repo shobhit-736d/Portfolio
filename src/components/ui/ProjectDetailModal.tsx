@@ -78,9 +78,9 @@ export function ProjectDetailModal({ project, onClose }: ProjectDetailModalProps
           >
             {/* Sticky header */}
             <div className="sticky top-0 z-10 flex items-center justify-between border-b border-border-token bg-bg/95 px-6 py-4 backdrop-blur-sm sm:px-8">
-              <div className="flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.18em] text-muted">
-                <span className="text-terracotta">{project.number}</span>
-                <span aria-hidden="true">/</span>
+              <div className="flex items-center gap-2.5 font-mono text-[12px] text-muted">
+                <span className="font-medium text-terracotta">{project.number}</span>
+                <span className="text-border-strong" aria-hidden="true">/</span>
                 <span>{project.category}</span>
               </div>
 
@@ -89,7 +89,7 @@ export function ProjectDetailModal({ project, onClose }: ProjectDetailModalProps
                 type="button"
                 onClick={onClose}
                 aria-label="Close project details"
-                className="inline-flex h-9 w-9 items-center justify-center rounded-[2px] border border-border-token text-fg-soft transition-colors hover:border-fg hover:bg-surface hover:text-fg"
+                className="inline-flex h-9 w-9 cursor-pointer items-center justify-center rounded-[3px] border border-border-token text-fg-soft transition-colors hover:border-fg hover:bg-surface hover:text-fg"
               >
                 <X className="h-4 w-4" aria-hidden="true" />
               </button>
@@ -98,18 +98,18 @@ export function ProjectDetailModal({ project, onClose }: ProjectDetailModalProps
             <div className="p-6 sm:p-8 lg:p-10">
               <h3
                 id="project-modal-title"
-                className="font-serif text-[clamp(2.2rem,5vw,3.3rem)] leading-[1.05] text-fg"
+                className="font-display text-[clamp(2.2rem,4.5vw,3rem)] font-semibold leading-[1.06] tracking-[-0.03em] text-fg"
               >
                 {project.title}
               </h3>
 
               {project.tagline && (
-                <p className="mt-2 font-serif text-[20px] italic text-accent">
+                <p className="mt-2 font-serif text-[22px] font-normal italic text-accent">
                   {project.tagline}
                 </p>
               )}
 
-              <p className="mt-5 text-[15.5px] leading-[1.75] text-fg-soft">
+              <p className="mt-5 font-sans text-[16px] font-normal leading-[1.7] text-fg-soft">
                 {project.description}
               </p>
 
@@ -119,18 +119,18 @@ export function ProjectDetailModal({ project, onClose }: ProjectDetailModalProps
 
               <div className="mt-8 grid grid-cols-1 gap-8 border-t border-border-token pt-8 md:grid-cols-12">
                 <div className="md:col-span-6">
-                  <h4 className="font-mono text-[11px] uppercase tracking-[0.18em] text-muted">
-                    Key Highlights
+                  <h4 className="font-sans text-[14px] font-semibold text-fg">
+                    Key highlights
                   </h4>
                   <ul className="mt-4 space-y-2.5">
                     {project.highlights.map((highlight) => (
                       <li
                         key={highlight}
-                        className="flex items-start gap-2.5 text-[14.5px] leading-relaxed text-fg"
+                        className="flex items-start gap-2.5 font-sans text-[15px] font-normal leading-relaxed text-fg-soft"
                       >
                         <span
                           aria-hidden="true"
-                          className="mt-[9px] inline-block h-1 w-1 shrink-0 rounded-full bg-terracotta"
+                          className="mt-[10px] inline-block h-1.5 w-1.5 shrink-0 rounded-full bg-terracotta/85"
                         />
                         <span>{highlight}</span>
                       </li>
@@ -139,15 +139,15 @@ export function ProjectDetailModal({ project, onClose }: ProjectDetailModalProps
                 </div>
 
                 <div className="md:col-span-6">
-                  <h4 className="font-mono text-[11px] uppercase tracking-[0.18em] text-muted">
+                  <h4 className="font-sans text-[14px] font-semibold text-fg">
                     Contribution
                   </h4>
-                  <p className="mt-4 text-[14.5px] leading-[1.75] text-fg-soft">
+                  <p className="mt-3 font-sans text-[15px] font-normal leading-[1.7] text-fg-soft">
                     {project.contribution}
                   </p>
 
-                  <h4 className="mt-7 font-mono text-[11px] uppercase tracking-[0.18em] text-muted">
-                    Technology Stack
+                  <h4 className="mt-7 font-sans text-[14px] font-semibold text-fg">
+                    Technology stack
                   </h4>
                   <div className="mt-3 flex flex-wrap gap-1.5">
                     {project.stack.map((tech) => (
@@ -165,7 +165,7 @@ export function ProjectDetailModal({ project, onClose }: ProjectDetailModalProps
                       href={project.liveUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 rounded-[2px] border border-accent bg-accent px-5 py-2.5 text-[13.5px] font-medium text-accent-fg transition-colors hover:bg-accent-hover"
+                      className="inline-flex items-center gap-2 rounded-[3px] border border-accent bg-accent px-5 py-2.5 font-sans text-[14px] font-semibold text-accent-fg transition-colors hover:bg-accent-hover"
                     >
                       <span>Live Demo</span>
                       <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
@@ -177,7 +177,7 @@ export function ProjectDetailModal({ project, onClose }: ProjectDetailModalProps
                       href={project.githubUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 rounded-[2px] border border-border-strong px-5 py-2.5 text-[13.5px] font-medium text-fg transition-colors hover:border-fg hover:bg-surface"
+                      className="inline-flex items-center gap-2 rounded-[3px] border border-border-strong px-5 py-2.5 font-sans text-[14px] font-semibold text-fg transition-colors hover:border-fg hover:bg-surface"
                     >
                       <Github className="h-4 w-4" aria-hidden="true" />
                       <span>Source Code</span>
@@ -188,7 +188,7 @@ export function ProjectDetailModal({ project, onClose }: ProjectDetailModalProps
                     <a
                       href="#contact"
                       onClick={onClose}
-                      className="inline-flex items-center gap-2 rounded-[2px] border border-accent bg-accent px-5 py-2.5 text-[13.5px] font-medium text-accent-fg transition-colors hover:bg-accent-hover"
+                      className="inline-flex items-center gap-2 rounded-[3px] border border-accent bg-accent px-5 py-2.5 font-sans text-[14px] font-semibold text-accent-fg transition-colors hover:bg-accent-hover"
                     >
                       <span>Request Walkthrough</span>
                       <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
@@ -199,7 +199,7 @@ export function ProjectDetailModal({ project, onClose }: ProjectDetailModalProps
                 <button
                   type="button"
                   onClick={onClose}
-                  className="cursor-pointer font-mono text-[11px] uppercase tracking-[0.16em] text-fg-soft editorial-underline"
+                  className="cursor-pointer font-sans text-[14px] font-semibold text-fg-soft editorial-underline"
                 >
                   Close
                 </button>

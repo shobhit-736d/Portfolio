@@ -38,23 +38,23 @@ export function Experience() {
 
                   {/* Left meta column */}
                   <div className="lg:col-span-4">
-                    <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-terracotta">
-                      0{idx + 1} / Role
+                    <span className="font-mono text-[11.5px] font-medium text-terracotta">
+                      0{idx + 1}
                     </span>
-                    <h3 className="mt-2 font-serif text-[clamp(1.85rem,3vw,2.4rem)] leading-[1.1] text-fg">
+                    <h3 className="mt-1.5 font-display text-[clamp(1.75rem,3vw,2.25rem)] font-semibold leading-[1.1] tracking-[-0.025em] text-fg">
                       {item.company}
                     </h3>
-                    <p className="mt-1.5 font-mono text-[12px] font-medium uppercase tracking-[0.12em] text-accent">
+                    <p className="mt-1.5 font-sans text-[15px] font-semibold text-accent">
                       {item.role}
                     </p>
 
-                    <div className="mt-4 flex flex-col gap-1.5 text-[13.5px] text-muted">
+                    <div className="mt-4 flex flex-col gap-1.5 font-sans text-[14px] text-muted">
                       <span className="inline-flex items-center gap-1.5">
                         <MapPin className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                         <span>{item.location}</span>
                       </span>
                       {item.period && (
-                        <span className="font-mono text-[11px] tracking-[0.08em]">
+                        <span className="font-mono text-[11.5px]">
                           {item.period}
                         </span>
                       )}
@@ -63,7 +63,7 @@ export function Experience() {
 
                   {/* Right detail column */}
                   <div className="border-t border-border-token pt-6 lg:col-span-8 lg:border-t-0 lg:pt-1">
-                    <p className="max-w-[65ch] text-[15.5px] leading-[1.75] text-fg">
+                    <p className="max-w-[65ch] font-sans text-[16px] font-medium leading-[1.7] text-fg md:text-[17px]">
                       {item.summary}
                     </p>
 
@@ -71,11 +71,11 @@ export function Experience() {
                       {item.responsibilities.map((point) => (
                         <li
                           key={point}
-                          className="flex items-start gap-3 text-[15px] leading-relaxed text-fg-soft"
+                          className="flex items-start gap-3 font-sans text-[15.5px] font-normal leading-[1.7] text-fg-soft md:text-[16px]"
                         >
                           <span
                             aria-hidden="true"
-                            className="mt-[10px] inline-block h-1 w-1 shrink-0 rounded-full bg-terracotta"
+                            className="mt-[11px] inline-block h-1.5 w-1.5 shrink-0 rounded-full bg-terracotta/85"
                           />
                           <span>{point}</span>
                         </li>

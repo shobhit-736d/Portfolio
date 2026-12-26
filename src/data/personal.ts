@@ -65,17 +65,17 @@ export const personal: PersonalData = {
   displayName: 'SHOBHIT YADAV',
   initials: 'SY',
   role: 'Full Stack / MERN Stack Developer',
-  introLabel: "HELLO, I'M SHOBHIT YADAV",
+  introLabel: "Hello, I'm",
   heroHeadline: 'Building thoughtful digital experiences through',
   heroHeadlineItalic: 'code and creativity.',
   heroSubheading:
     "I'm a Full Stack Developer focused on building responsive web applications, scalable backend systems and meaningful digital experiences.",
-  specialization: ['React.js', 'Node.js', 'MongoDB', 'TypeScript'],
+  specialization: ['MERN Stack', 'React.js', 'Node.js', 'MongoDB', 'TypeScript'],
   tickerStrip: [
-    'FULL STACK DEVELOPMENT',
-    'PRODUCT THINKING',
-    'CLEAN CODE',
-    'USER EXPERIENCE',
+    'Full Stack Development',
+    'Product Thinking',
+    'Clean Code',
+    'User Experience',
   ],
   portraitUrl: '/images/shobhit-portrait.jpg',
   portraitAlt: 'Shobhit Yadav, Full Stack Developer',
@@ -109,7 +109,7 @@ export const personal: PersonalData = {
     },
   ],
   about: {
-    label: '01 / ABOUT',
+    label: '01 / About',
     heading: 'A little about me.',
     paragraphs: [
       "I'm Shobhit Yadav, a Full Stack Developer who enjoys turning ideas into practical, well-crafted digital products.",
@@ -133,7 +133,7 @@ export const personal: PersonalData = {
     ],
   },
   contact: {
-    label: '06 / CONTACT',
+    label: '06 / Contact',
     heading: 'Have something in mind?',
     description:
       "Whether you're looking to collaborate, build a product or discuss an opportunity, I'd be happy to hear from you.",

@@ -46,7 +46,7 @@ export function Expertise() {
                 <div className="group grid grid-cols-1 gap-6 py-8 transition-colors duration-200 hover:bg-surface/45 md:grid-cols-12 md:items-start md:gap-8 md:px-3 md:py-9">
                   {/* Index & Category */}
                   <div className="flex items-start gap-4 md:col-span-4">
-                    <span className="mt-1 font-mono text-[11px] text-terracotta">
+                    <span className="mt-1.5 font-mono text-[11.5px] font-medium text-terracotta">
                       {group.index}
                     </span>
                     <div>
@@ -55,11 +55,11 @@ export function Expertise() {
                           className="h-4 w-4 text-muted transition-colors duration-200 group-hover:text-accent"
                           aria-hidden="true"
                         />
-                        <h3 className="font-serif text-[clamp(1.6rem,2.4vw,2rem)] leading-tight text-fg">
+                        <h3 className="font-display text-[22px] font-semibold leading-tight tracking-[-0.02em] text-fg sm:text-[24px]">
                           {group.title}
                         </h3>
                       </div>
-                      <p className="mt-1.5 max-w-[30ch] text-[13.5px] leading-relaxed text-muted">
+                      <p className="mt-1.5 max-w-[30ch] font-sans text-[14px] leading-relaxed text-muted">
                         {group.description}
                       </p>
                     </div>
@@ -71,11 +71,11 @@ export function Expertise() {
                       {group.items.map((skill) => (
                         <li
                           key={skill}
-                          className="inline-flex items-center gap-2.5 text-[15px] text-fg-soft transition-colors duration-200 hover:text-fg"
+                          className="inline-flex items-center gap-2.5 font-sans text-[15.5px] font-medium text-fg-soft transition-colors duration-200 hover:text-fg"
                         >
                           <span
                             aria-hidden="true"
-                            className="h-1 w-1 rounded-full bg-border-strong transition-colors duration-200 group-hover:bg-accent"
+                            className="h-1.5 w-1.5 rounded-full bg-border-strong transition-colors duration-200 group-hover:bg-accent"
                           />
                           <span>{skill}</span>
                         </li>

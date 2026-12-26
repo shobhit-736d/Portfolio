@@ -19,18 +19,25 @@ export function Hero() {
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, ease: EDITORIAL_EASE }}
-              className="flex flex-wrap items-center gap-x-5 gap-y-2"
+              className="flex flex-wrap items-center gap-x-3 gap-y-2"
             >
-              <p className="flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.22em] text-muted">
+              <p className="flex items-center gap-2.5 font-sans text-[14px] font-medium text-fg-soft">
                 <span
                   className="inline-block h-px w-6 bg-terracotta"
                   aria-hidden="true"
                 />
-                <span>{personal.introLabel}</span>
+                <span>
+                  {personal.introLabel}{' '}
+                  <strong className="font-semibold text-fg">{personal.name}</strong>
+                </span>
+                <span className="text-border-strong" aria-hidden="true">
+                  ·
+                </span>
+                <span className="font-medium text-accent">Full Stack Developer</span>
               </p>
 
               {personal.availability.show && personal.availability.label && (
-                <span className="inline-flex items-center gap-2 border-l border-border-token pl-4 font-mono text-[11px] tracking-[0.06em] text-fg-soft">
+                <span className="inline-flex items-center gap-2 border-l border-border-token pl-3 font-mono text-[11.5px] text-fg-soft">
                   <span
                     aria-hidden="true"
                     className={`h-1.5 w-1.5 rounded-full ${
@@ -48,19 +55,24 @@ export function Hero() {
               initial={{ opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.65, delay: 0.08, ease: EDITORIAL_EASE }}
-              className="mt-7 font-serif text-[clamp(2.85rem,6.4vw,5.4rem)] leading-[1.03] tracking-[-0.025em] text-fg"
+              className="mt-6 font-display text-[clamp(2.55rem,6vw,5.5rem)] font-semibold leading-[1.03] tracking-[-0.032em] text-fg sm:text-[clamp(3.5rem,6vw,5.5rem)]"
             >
               {personal.heroHeadline}{' '}
-              <em className="italic text-accent">{personal.heroHeadlineItalic}</em>
+              <em className="font-serif font-normal italic tracking-[-0.01em] text-accent">
+                {personal.heroHeadlineItalic}
+              </em>
             </motion.h1>
 
             <motion.p
               initial={{ opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.16, ease: EDITORIAL_EASE }}
-              className="mt-7 max-w-[60ch] text-[16px] leading-[1.7] text-fg-soft md:text-[17px]"
+              className="mt-6 max-w-[58ch] font-sans text-[16px] font-normal leading-[1.7] text-fg-soft sm:text-[17px] md:text-[18px]"
             >
-              {personal.heroSubheading}
+              I&apos;m a{' '}
+              <span className="font-semibold text-fg">Full Stack Developer</span>{' '}
+              focused on building responsive web applications, scalable backend
+              systems and meaningful digital experiences.
             </motion.p>
 
             {/* Compact specialization line */}
@@ -68,14 +80,20 @@ export function Hero() {
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, delay: 0.22, ease: EDITORIAL_EASE }}
-              className="mt-6 flex flex-wrap items-center gap-x-2.5 gap-y-1 font-mono text-[12px] tracking-[0.04em] text-muted"
+              className="mt-6 flex flex-wrap items-center gap-x-2.5 gap-y-1.5 font-mono text-[12px] tracking-[0.01em] text-muted"
               aria-label="Primary specialization"
             >
               {personal.specialization.map((item, idx) => (
                 <span key={item} className="inline-flex items-center gap-2.5">
-                  <span className="text-fg-soft">{item}</span>
+                  <span
+                    className={
+                      idx === 0 ? 'font-medium text-accent' : 'text-fg-soft'
+                    }
+                  >
+                    {item}
+                  </span>
                   {idx < personal.specialization.length - 1 && (
-                    <span className="text-terracotta" aria-hidden="true">
+                    <span className="text-terracotta/80" aria-hidden="true">
                       /
                     </span>
                   )}
@@ -88,7 +106,7 @@ export function Hero() {
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, delay: 0.28, ease: EDITORIAL_EASE }}
-              className="mt-10 flex flex-wrap items-center gap-4"
+              className="mt-9 flex flex-wrap items-center gap-4"
             >
               <LinkButton href="#work" variant="primary">
                 <span>Explore My Work</span>
@@ -103,9 +121,9 @@ export function Hero() {
               <a
                 href={personal.resumeUrl}
                 download={personal.resumeFileName}
-                className="editorial-link ml-1 inline-flex items-center gap-2 py-2 font-mono text-[12px] uppercase tracking-[0.14em] text-fg-soft transition-colors hover:text-accent"
+                className="editorial-link ml-1 inline-flex items-center gap-2 py-2 font-sans text-[14px] font-semibold text-fg-soft transition-colors hover:text-accent"
               >
-                <FileText className="h-3.5 w-3.5" aria-hidden="true" />
+                <FileText className="h-4 w-4" aria-hidden="true" />
                 <span>Resume PDF</span>
               </a>
             </motion.div>
@@ -132,8 +150,8 @@ export function Hero() {
                     decoding="async"
                   />
                 </div>
-                <figcaption className="flex items-center justify-between pt-2.5 pb-0.5 font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
-                  <span>{personal.name}</span>
+                <figcaption className="flex items-center justify-between pt-2.5 pb-0.5 font-mono text-[11px] text-muted">
+                  <span className="font-medium text-fg-soft">{personal.name}</span>
                   <span>{personal.location}</span>
                 </figcaption>
               </figure>
@@ -206,7 +224,7 @@ export function Hero() {
             {personal.tickerStrip.map((label, idx) => (
               <li
                 key={label}
-                className="flex items-center gap-4 font-mono text-[10.5px] uppercase tracking-[0.2em] text-muted sm:text-[11px]"
+                className="flex items-center gap-4 font-sans text-[12.5px] font-medium tracking-[0.01em] text-fg-soft sm:text-[13px]"
               >
                 <span>{label}</span>
                 {idx < personal.tickerStrip.length - 1 && (

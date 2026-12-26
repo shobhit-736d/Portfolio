@@ -50,13 +50,17 @@ export function Work() {
                   <div
                     className={`lg:col-span-5 ${isReversed ? 'lg:order-1' : 'lg:order-2'}`}
                   >
-                    <div className="flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.18em] text-muted">
-                      <span className="text-terracotta">PROJECT {project.number}</span>
-                      <span aria-hidden="true">/</span>
+                    <div className="flex items-center gap-2.5 font-mono text-[12px] text-muted">
+                      <span className="font-medium text-terracotta">
+                        {project.number}
+                      </span>
+                      <span className="text-border-strong" aria-hidden="true">
+                        /
+                      </span>
                       <span>{project.category}</span>
                     </div>
 
-                    <h3 className="mt-4 font-serif text-[clamp(2.15rem,3.6vw,3.1rem)] leading-[1.06] text-fg">
+                    <h3 className="mt-3.5 font-display text-[clamp(2.15rem,3.6vw,3rem)] font-semibold leading-[1.06] tracking-[-0.03em] text-fg sm:text-[clamp(2.4rem,3.4vw,3rem)]">
                       <button
                         type="button"
                         onClick={() => setSelectedProject(project)}
@@ -67,20 +71,20 @@ export function Work() {
                     </h3>
 
                     {project.tagline && (
-                      <p className="mt-1.5 font-serif text-[19px] italic text-accent">
+                      <p className="mt-2 font-serif text-[22px] font-normal italic text-accent">
                         {project.tagline}
                       </p>
                     )}
 
-                    <p className="mt-4 text-[15.5px] leading-[1.75] text-fg-soft">
+                    <p className="mt-4 font-sans text-[16px] font-normal leading-[1.7] text-fg-soft">
                       {project.description}
                     </p>
 
-                    <div className="mt-5 border-l-2 border-terracotta/70 pl-4">
-                      <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
-                        Key Contribution
+                    <div className="mt-5 border-l-2 border-terracotta/80 pl-4">
+                      <p className="font-sans text-[12.5px] font-semibold text-fg">
+                        Key contribution
                       </p>
-                      <p className="mt-1.5 text-[14px] leading-relaxed text-fg-soft">
+                      <p className="mt-1 font-sans text-[14.5px] font-normal leading-[1.68] text-fg-soft">
                         {project.contribution}
                       </p>
                     </div>
@@ -99,9 +103,9 @@ export function Work() {
                       <button
                         type="button"
                         onClick={() => setSelectedProject(project)}
-                        className="editorial-link cursor-pointer font-mono text-[11px] uppercase tracking-[0.15em] text-fg transition-colors hover:text-accent"
+                        className="editorial-link cursor-pointer font-sans text-[14px] font-semibold text-fg transition-colors hover:text-accent"
                       >
-                        <Plus className="h-3.5 w-3.5" aria-hidden="true" />
+                        <Plus className="h-4 w-4" aria-hidden="true" />
                         <span>View Details</span>
                       </button>
 
@@ -110,11 +114,11 @@ export function Work() {
                           href={project.liveUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="editorial-link group/live font-mono text-[11px] uppercase tracking-[0.15em] text-accent transition-colors hover:text-fg"
+                          className="editorial-link group/live font-sans text-[14px] font-semibold text-accent transition-colors hover:text-fg"
                         >
                           <span>Live Demo</span>
                           <ArrowUpRight
-                            className="h-3.5 w-3.5 transition-transform duration-200 group-hover/live:translate-x-0.5 group-hover/live:-translate-y-0.5"
+                            className="h-4 w-4 transition-transform duration-200 group-hover/live:translate-x-0.5 group-hover/live:-translate-y-0.5"
                             aria-hidden="true"
                           />
                         </a>
@@ -125,9 +129,9 @@ export function Work() {
                           href={project.githubUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="editorial-link font-mono text-[11px] uppercase tracking-[0.15em] text-fg-soft transition-colors hover:text-fg"
+                          className="editorial-link font-sans text-[14px] font-medium text-fg-soft transition-colors hover:text-fg"
                         >
-                          <Github className="h-3.5 w-3.5" aria-hidden="true" />
+                          <Github className="h-4 w-4" aria-hidden="true" />
                           <span>Source Code</span>
                         </a>
                       )}
@@ -135,10 +139,10 @@ export function Work() {
                       {!project.liveUrl && !project.githubUrl && (
                         <a
                           href="#contact"
-                          className="editorial-link font-mono text-[11px] uppercase tracking-[0.15em] text-muted transition-colors hover:text-accent"
+                          className="editorial-link font-sans text-[14px] font-medium text-muted transition-colors hover:text-accent"
                         >
                           <span>Request Walkthrough</span>
-                          <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
+                          <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                         </a>
                       )}
                     </div>

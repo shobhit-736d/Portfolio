@@ -15,7 +15,7 @@ export interface AchievementItem {
 }
 
 export const backgroundData = {
-  label: '05 / BACKGROUND',
+  label: '05 / Background',
   heading: 'Learning never stops.',
   educationTitle: 'Education',
   achievementsTitle: 'Achievement',

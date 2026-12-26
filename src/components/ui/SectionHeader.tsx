@@ -9,6 +9,24 @@ interface SectionHeaderProps {
   align?: 'left' | 'split';
 }
 
+function SectionLabel({ label }: { label: string }) {
+  const slashIdx = label.indexOf('/');
+  const number = slashIdx >= 0 ? label.slice(0, slashIdx).trim() : '';
+  const title = slashIdx >= 0 ? label.slice(slashIdx + 1).trim() : label;
+
+  return (
+    <div className="flex items-center gap-2.5 font-mono text-[12px] font-normal tracking-[0.04em] text-muted">
+      {number && <span className="font-medium text-terracotta">{number}</span>}
+      {number && (
+        <span className="text-border-strong" aria-hidden="true">
+          /
+        </span>
+      )}
+      <span>{title}</span>
+    </div>
+  );
+}
+
 export function SectionHeader({
   label,
   heading,
@@ -19,19 +37,16 @@ export function SectionHeader({
 }: SectionHeaderProps) {
   if (align === 'split' && intro) {
     return (
-      <Reveal className={`mb-14 md:mb-20 ${className}`}>
-        <div className="flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.2em] text-muted">
-          <span className="inline-block h-px w-6 bg-terracotta" aria-hidden="true" />
-          <span>{label}</span>
-        </div>
-        <div className="mt-5 grid grid-cols-1 gap-6 md:grid-cols-12 md:items-end">
+      <Reveal className={`mb-14 md:mb-18 ${className}`}>
+        <SectionLabel label={label} />
+        <div className="mt-4 grid grid-cols-1 gap-6 md:grid-cols-12 md:items-end">
           <h2
             id={headingId}
-            className="font-serif text-[clamp(2.5rem,5vw,4rem)] leading-[1.06] text-fg md:col-span-7"
+            className="font-display text-[clamp(2.25rem,4.5vw,4rem)] font-semibold leading-[1.06] tracking-[-0.03em] text-fg sm:text-[clamp(2.8rem,4.5vw,4rem)] md:col-span-7"
           >
             {heading}
           </h2>
-          <p className="max-w-md text-[15px] leading-relaxed text-fg-soft md:col-span-5 md:justify-self-end md:text-right">
+          <p className="max-w-md font-sans text-[16px] font-normal leading-[1.7] text-fg-soft md:col-span-5 md:justify-self-end md:text-right">
             {intro}
           </p>
         </div>
@@ -40,19 +55,16 @@ export function SectionHeader({
   }
 
   return (
-    <Reveal className={`mb-14 md:mb-20 ${className}`}>
-      <div className="flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.2em] text-muted">
-        <span className="inline-block h-px w-6 bg-terracotta" aria-hidden="true" />
-        <span>{label}</span>
-      </div>
+    <Reveal className={`mb-14 md:mb-18 ${className}`}>
+      <SectionLabel label={label} />
       <h2
         id={headingId}
-        className="mt-5 font-serif text-[clamp(2.5rem,5vw,4rem)] leading-[1.06] text-fg"
+        className="mt-4 font-display text-[clamp(2.25rem,4.5vw,4rem)] font-semibold leading-[1.06] tracking-[-0.03em] text-fg sm:text-[clamp(2.8rem,4.5vw,4rem)]"
       >
         {heading}
       </h2>
       {intro && (
-        <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-fg-soft md:text-base">
+        <p className="mt-5 max-w-2xl font-sans text-[16px] font-normal leading-[1.7] text-fg-soft md:text-[17px]">
           {intro}
         </p>
       )}

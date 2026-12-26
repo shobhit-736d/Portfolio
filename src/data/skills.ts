@@ -16,7 +16,7 @@ export interface SkillGroup {
 }
 
 export const skillsData = {
-  label: '04 / EXPERTISE',
+  label: '04 / Expertise',
   heading: 'Tools of my trade.',
   intro:
     'Technologies and disciplines I use across frontend engineering, backend systems, data storage and web performance.',

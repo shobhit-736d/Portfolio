@@ -64,10 +64,10 @@ export function Navbar({ activeSection, theme, onToggleTheme }: NavbarProps) {
         {/* Brand */}
         <a
           href="#home"
-          className="font-mono text-[12px] font-medium uppercase tracking-[0.2em] text-fg transition-colors hover:text-accent"
+          className="font-display text-[17px] font-semibold tracking-[-0.025em] text-fg transition-colors hover:text-accent"
           aria-label="Shobhit Yadav — back to top"
         >
-          {personal.displayName}
+          {personal.name}
         </a>
 
         {/* Desktop Nav */}
@@ -80,8 +80,8 @@ export function Navbar({ activeSection, theme, onToggleTheme }: NavbarProps) {
                   <a
                     href={item.href}
                     aria-current={isActive ? 'true' : undefined}
-                    className={`relative py-1 text-[13px] transition-colors duration-200 ${
-                      isActive ? 'font-medium text-fg' : 'text-fg-soft hover:text-fg'
+                    className={`relative py-1 font-sans text-[14px] transition-colors duration-200 ${
+                      isActive ? 'font-semibold text-fg' : 'font-medium text-fg-soft hover:text-fg'
                     }`}
                   >
                     {item.label}
@@ -90,7 +90,7 @@ export function Navbar({ activeSection, theme, onToggleTheme }: NavbarProps) {
                         layoutId="nav-active-indicator"
                         transition={{ duration: 0.32, ease: EDITORIAL_EASE }}
                         aria-hidden="true"
-                        className="absolute right-0 -bottom-0.5 left-0 h-px bg-terracotta"
+                        className="absolute right-0 -bottom-0.5 left-0 h-[1.5px] bg-terracotta"
                       />
                     )}
                   </a>
@@ -105,7 +105,7 @@ export function Navbar({ activeSection, theme, onToggleTheme }: NavbarProps) {
             <a
               href={personal.resumeUrl}
               download={personal.resumeFileName}
-              className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.14em] text-fg-soft transition-colors hover:text-accent"
+              className="inline-flex items-center gap-1.5 font-sans text-[13.5px] font-semibold text-fg-soft transition-colors hover:text-accent"
             >
               <span>Resume</span>
               <Download className="h-3.5 w-3.5" aria-hidden="true" />
@@ -198,10 +198,10 @@ export function Navbar({ activeSection, theme, onToggleTheme }: NavbarProps) {
                           isActive ? 'text-accent' : 'text-fg hover:text-accent'
                         }`}
                       >
-                        <span className="font-serif text-[26px] leading-none">
+                        <span className="font-display text-[24px] font-semibold leading-none tracking-[-0.02em]">
                           {item.label}
                         </span>
-                        <span className="font-mono text-[11px] text-muted">
+                        <span className="font-mono text-[11.5px] text-terracotta">
                           0{idx + 1}
                         </span>
                       </a>
@@ -215,7 +215,7 @@ export function Navbar({ activeSection, theme, onToggleTheme }: NavbarProps) {
                   href={personal.resumeUrl}
                   download={personal.resumeFileName}
                   onClick={handleLinkClick}
-                  className="inline-flex items-center gap-2 rounded-[2px] border border-accent bg-accent px-5 py-3 font-sans text-[14px] font-medium text-accent-fg transition-colors hover:bg-accent-hover"
+                  className="inline-flex items-center gap-2 rounded-[3px] border border-accent bg-accent px-5 py-3 font-sans text-[14px] font-semibold text-accent-fg transition-colors hover:bg-accent-hover"
                 >
                   <span>Download Resume</span>
                   <Download className="h-4 w-4" aria-hidden="true" />

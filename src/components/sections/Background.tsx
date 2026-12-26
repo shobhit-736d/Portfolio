@@ -20,7 +20,7 @@ export function Background() {
         <div className="grid grid-cols-1 gap-14 lg:grid-cols-12 lg:gap-16">
           {/* Compact Education Timeline */}
           <div className="lg:col-span-7">
-            <div className="mb-8 flex items-center gap-2.5 font-mono text-[11px] uppercase tracking-[0.2em] text-muted">
+            <div className="mb-8 flex items-center gap-2.5 font-sans text-[14px] font-semibold text-fg">
               <GraduationCap className="h-4 w-4 text-accent" aria-hidden="true" />
               <span>{backgroundData.educationTitle}</span>
             </div>
@@ -39,21 +39,23 @@ export function Background() {
                         aria-hidden="true"
                         className="absolute top-2 -left-6 h-[9px] w-[9px] rounded-full border-2 border-accent bg-bg transition-colors duration-200 group-hover:bg-accent sm:-left-8"
                       />
-                      <div className="flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[11px] tracking-[0.12em] text-muted">
-                        <span className="text-terracotta">{edu.period}</span>
+                      <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 font-mono text-[12px] text-muted">
+                        <span className="font-medium text-terracotta">
+                          {edu.period}
+                        </span>
                         {edu.status && (
                           <>
                             <span aria-hidden="true">·</span>
-                            <span className="uppercase text-accent">
+                            <span className="font-sans text-[12px] font-semibold text-accent">
                               {edu.status}
                             </span>
                           </>
                         )}
                       </div>
-                      <h3 className="mt-2 font-serif text-[clamp(1.5rem,2.4vw,1.95rem)] leading-snug text-fg">
+                      <h3 className="mt-2 font-display text-[22px] font-semibold leading-snug tracking-[-0.02em] text-fg sm:text-[24px]">
                         {edu.degree}
                       </h3>
-                      <p className="mt-1 text-[15px] text-fg-soft">
+                      <p className="mt-1 font-sans text-[15.5px] font-normal text-fg-soft">
                         {edu.institution}
                       </p>
                     </li>
@@ -65,7 +67,7 @@ export function Background() {
 
           {/* Achievement Column */}
           <div className="lg:col-span-5">
-            <div className="mb-8 flex items-center gap-2.5 font-mono text-[11px] uppercase tracking-[0.2em] text-muted">
+            <div className="mb-8 flex items-center gap-2.5 font-sans text-[14px] font-semibold text-fg">
               <Award className="h-4 w-4 text-terracotta" aria-hidden="true" />
               <span>{backgroundData.achievementsTitle}</span>
             </div>
@@ -74,14 +76,16 @@ export function Background() {
               {backgroundData.achievements.map((achievement) => (
                 <Reveal key={achievement.id} delay={0.1}>
                   <article className="border border-border-token bg-surface/65 p-7 sm:p-8">
-                    <div className="flex items-center justify-between border-b border-border-token pb-3 font-mono text-[11px] tracking-[0.1em] text-muted">
+                    <div className="flex items-center justify-between gap-2 border-b border-border-token pb-3 font-mono text-[11.5px] text-muted">
                       <span>{achievement.issuer}</span>
-                      <span className="text-terracotta">{achievement.date}</span>
+                      <span className="font-medium text-terracotta">
+                        {achievement.date}
+                      </span>
                     </div>
-                    <h3 className="mt-5 font-serif text-[clamp(1.65rem,2.6vw,2.1rem)] leading-tight text-fg">
+                    <h3 className="mt-5 font-display text-[22px] font-semibold leading-tight tracking-[-0.02em] text-fg sm:text-[24px]">
                       {achievement.title}
                     </h3>
-                    <p className="mt-3 text-[15px] leading-[1.75] text-fg-soft">
+                    <p className="mt-3 font-sans text-[15.5px] font-normal leading-[1.7] text-fg-soft">
                       {achievement.description}
                     </p>
                   </article>

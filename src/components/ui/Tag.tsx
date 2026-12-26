@@ -12,7 +12,7 @@ export function Tag({ children, variant = 'default', className = '' }: TagProps)
 
   return (
     <span
-      className={`inline-flex items-center rounded-[2px] border px-2.5 py-1 font-mono text-[11px] leading-none tracking-[0.02em] ${styles} ${className}`}
+      className={`inline-flex items-center rounded-[2px] border px-2.5 py-1 font-mono text-[11.5px] font-normal leading-none tracking-[0.01em] ${styles} ${className}`}
     >
       {children}
     </span>

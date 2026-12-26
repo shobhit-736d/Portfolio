@@ -11,12 +11,12 @@ export interface ExperienceItem {
 }
 
 export const experienceData = {
-  label: '02 / EXPERIENCE',
+  label: '02 / Experience',
   heading: "Where I've worked.",
   items: [
     {
       id: 'shaac',
-      role: 'WEB DEVELOPER',
+      role: 'Web Developer',
       company: 'SHAAC',
       location: 'Lucknow, Uttar Pradesh',
       summary:
@@ -41,7 +41,7 @@ export const experienceData = {
     },
     {
       id: 'digicoders',
-      role: 'MERN STACK DEVELOPER',
+      role: 'MERN Stack Developer',
       company: 'DigiCoders',
       location: 'Lucknow, Uttar Pradesh',
       summary:

@@ -38,10 +38,10 @@ export function ProjectPreview({ project, className = '' }: ProjectPreviewProps)
       <div className="relative flex min-h-[240px] w-full flex-col justify-between overflow-hidden border border-border-token bg-bg p-4 transition-colors duration-300 group-hover:border-border-strong sm:aspect-[16/10] sm:min-h-0 sm:p-7">
         {/* Subtle header chrome */}
         <div className="flex items-center justify-between gap-2 border-b border-border-token pb-3">
-          <span className="truncate font-mono text-[10px] uppercase tracking-[0.16em] text-muted sm:tracking-[0.18em]">
-            {project.number} / {project.title}
+          <span className="truncate font-mono text-[11px] text-muted">
+            <span className="font-medium text-terracotta">{project.number}</span> / {project.title}
           </span>
-          <span className="shrink-0 font-mono text-[9px] uppercase tracking-[0.14em] text-terracotta sm:text-[9.5px] sm:tracking-[0.16em]">
+          <span className="shrink-0 font-mono text-[11px] text-accent">
             System Overview
           </span>
         </div>
@@ -54,7 +54,7 @@ export function ProjectPreview({ project, className = '' }: ProjectPreviewProps)
         </div>
 
         {/* Footer metadata */}
-        <div className="flex items-center justify-between gap-2 border-t border-border-token pt-3 font-mono text-[9.5px] uppercase tracking-[0.13em] text-muted sm:tracking-[0.15em]">
+        <div className="flex items-center justify-between gap-2 border-t border-border-token pt-3 font-mono text-[11px] text-muted">
           <span className="truncate">{project.category}</span>
           <span className="hidden shrink-0 sm:inline">{project.stack.slice(0, 3).join(' · ')}</span>
         </div>
@@ -69,18 +69,18 @@ function FlowPilotSchematic() {
       aria-hidden="true"
       className="preview-grid flex h-full w-full items-center justify-center border border-border-token/70 p-3 sm:px-4 sm:py-4"
     >
-      <div className="flex w-full max-w-[440px] flex-col items-stretch justify-between gap-0 sm:flex-row sm:items-center sm:gap-2.5">
+      <div className="flex w-full max-w-[460px] flex-col items-stretch justify-between gap-0 sm:flex-row sm:items-center sm:gap-2.5">
         {/* Trigger node */}
         <div className="flex flex-1 items-baseline justify-between border border-border-strong bg-bg px-3 py-2.5 transition-transform duration-500 ease-out group-hover:-translate-y-0.5 sm:block sm:px-3.5 sm:py-4">
           <div>
-            <span className="block font-mono text-[9px] uppercase tracking-[0.16em] text-terracotta">
+            <span className="block font-mono text-[10.5px] font-medium text-terracotta">
               01
             </span>
-            <span className="mt-0.5 block font-serif text-[18px] leading-tight text-fg sm:mt-1.5 sm:text-[20px]">
+            <span className="mt-0.5 block font-display text-[17px] font-semibold leading-tight tracking-[-0.02em] text-fg sm:mt-1.5 sm:text-[18px]">
               Trigger
             </span>
           </div>
-          <span className="block font-mono text-[9px] text-muted sm:mt-1">
+          <span className="block font-mono text-[10.5px] text-muted sm:mt-1">
             Event input
           </span>
         </div>
@@ -90,14 +90,14 @@ function FlowPilotSchematic() {
         {/* AI node */}
         <div className="flex flex-1 items-baseline justify-between border border-accent bg-surface px-3 py-2.5 transition-transform duration-500 ease-out group-hover:translate-y-0.5 sm:block sm:px-3.5 sm:py-4">
           <div>
-            <span className="block font-mono text-[9px] uppercase tracking-[0.16em] text-accent">
+            <span className="block font-mono text-[10.5px] font-medium text-accent">
               02
             </span>
-            <span className="mt-0.5 block font-serif text-[18px] leading-tight italic text-fg sm:mt-1.5 sm:text-[20px]">
+            <span className="mt-0.5 block font-display text-[17px] font-semibold leading-tight tracking-[-0.02em] text-fg sm:mt-1.5 sm:text-[18px]">
               AI Engine
             </span>
           </div>
-          <span className="block font-mono text-[9px] text-muted sm:mt-1">
+          <span className="block font-mono text-[10.5px] text-muted sm:mt-1">
             Orchestration
           </span>
         </div>
@@ -107,14 +107,14 @@ function FlowPilotSchematic() {
         {/* Queue node */}
         <div className="flex flex-1 items-baseline justify-between border border-border-strong bg-bg px-3 py-2.5 transition-transform duration-500 ease-out group-hover:-translate-y-0.5 sm:block sm:px-3.5 sm:py-4">
           <div>
-            <span className="block font-mono text-[9px] uppercase tracking-[0.16em] text-terracotta">
+            <span className="block font-mono text-[10.5px] font-medium text-terracotta">
               03
             </span>
-            <span className="mt-0.5 block font-serif text-[18px] leading-tight text-fg sm:mt-1.5 sm:text-[20px]">
+            <span className="mt-0.5 block font-display text-[17px] font-semibold leading-tight tracking-[-0.02em] text-fg sm:mt-1.5 sm:text-[18px]">
               Queue
             </span>
           </div>
-          <span className="block font-mono text-[9px] text-muted sm:mt-1">
+          <span className="block font-mono text-[10.5px] text-muted sm:mt-1">
             BullMQ job
           </span>
         </div>

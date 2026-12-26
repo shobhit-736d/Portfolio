@@ -169,13 +169,13 @@ export function Contact() {
             <div className="divide-y divide-border-token border-t border-b border-border-token">
               {/* Email */}
               <div className="py-6">
-                <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-muted">
+                <p className="font-mono text-[11.5px] text-muted">
                   Email
                 </p>
                 <div className="mt-2 flex flex-wrap items-center justify-between gap-3">
                   <a
                     href={`mailto:${personal.email}`}
-                    className="inline-flex items-center gap-2.5 font-serif text-[23px] text-fg transition-colors hover:text-accent sm:text-[26px]"
+                    className="inline-flex items-center gap-2.5 font-display text-[20px] font-semibold tracking-[-0.02em] text-fg transition-colors hover:text-accent sm:text-[22px]"
                   >
                     <Mail className="h-4 w-4 shrink-0 text-terracotta" aria-hidden="true" />
                     <span className="break-all">{personal.email}</span>
@@ -184,16 +184,16 @@ export function Contact() {
                     type="button"
                     onClick={handleCopyEmail}
                     aria-label="Copy email address"
-                    className="inline-flex items-center gap-1.5 rounded-[2px] border border-border-token px-2.5 py-1.5 font-mono text-[10px] uppercase tracking-[0.12em] text-fg-soft transition-colors hover:border-border-strong hover:bg-surface hover:text-fg"
+                    className="inline-flex cursor-pointer items-center gap-1.5 rounded-[3px] border border-border-token px-3 py-1.5 font-sans text-[12px] font-semibold text-fg-soft transition-colors hover:border-border-strong hover:bg-surface hover:text-fg"
                   >
                     {copiedEmail ? (
                       <>
-                        <Check className="h-3 w-3 text-accent" aria-hidden="true" />
+                        <Check className="h-3.5 w-3.5 text-accent" aria-hidden="true" />
                         <span>Copied</span>
                       </>
                     ) : (
                       <>
-                        <Copy className="h-3 w-3" aria-hidden="true" />
+                        <Copy className="h-3.5 w-3.5" aria-hidden="true" />
                         <span>Copy</span>
                       </>
                     )}
@@ -203,12 +203,12 @@ export function Contact() {
 
               {/* Phone */}
               <div className="py-6">
-                <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-muted">
+                <p className="font-mono text-[11.5px] text-muted">
                   Phone
                 </p>
                 <a
                   href={personal.phoneHref}
-                  className="mt-2 inline-flex items-center gap-2.5 font-serif text-[23px] text-fg transition-colors hover:text-accent sm:text-[26px]"
+                  className="mt-2 inline-flex items-center gap-2.5 font-display text-[20px] font-semibold tracking-[-0.02em] text-fg transition-colors hover:text-accent sm:text-[22px]"
                 >
                   <Phone className="h-4 w-4 shrink-0 text-terracotta" aria-hidden="true" />
                   <span>{personal.phone}</span>
@@ -217,7 +217,7 @@ export function Contact() {
 
               {/* Social Profiles */}
               <div className="py-6">
-                <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-muted">
+                <p className="font-mono text-[11.5px] text-muted">
                   Elsewhere
                 </p>
                 <div className="mt-4 flex flex-col gap-3">
@@ -229,7 +229,7 @@ export function Contact() {
                         href={social.href}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="group flex items-center justify-between border border-border-token bg-surface/40 px-4 py-3 text-[14.5px] text-fg transition-colors hover:border-border-strong hover:bg-surface"
+                        className="group flex items-center justify-between border border-border-token bg-surface/40 px-4 py-3 font-sans text-[15px] font-medium text-fg transition-colors hover:border-border-strong hover:bg-surface"
                       >
                         <span>{social.label}</span>
                         <ArrowUpRight
@@ -269,7 +269,7 @@ export function Contact() {
                 <div>
                   <label
                     htmlFor="contact-name"
-                    className="block font-mono text-[11px] uppercase tracking-[0.16em] text-muted"
+                    className="block font-sans text-[13.5px] font-semibold text-fg"
                   >
                     Name <span className="text-terracotta">*</span>
                   </label>
@@ -303,7 +303,7 @@ export function Contact() {
                 <div>
                   <label
                     htmlFor="contact-email"
-                    className="block font-mono text-[11px] uppercase tracking-[0.16em] text-muted"
+                    className="block font-sans text-[13.5px] font-semibold text-fg"
                   >
                     Email <span className="text-terracotta">*</span>
                   </label>
@@ -338,7 +338,7 @@ export function Contact() {
               <div className="mt-6">
                 <label
                   htmlFor="contact-subject"
-                  className="block font-mono text-[11px] uppercase tracking-[0.16em] text-muted"
+                  className="block font-sans text-[13.5px] font-semibold text-fg"
                 >
                   Subject <span className="text-terracotta">*</span>
                 </label>
@@ -373,7 +373,7 @@ export function Contact() {
               <div className="mt-6">
                 <label
                   htmlFor="contact-message"
-                  className="block font-mono text-[11px] uppercase tracking-[0.16em] text-muted"
+                  className="block font-sans text-[13.5px] font-semibold text-fg"
                 >
                   Message <span className="text-terracotta">*</span>
                 </label>

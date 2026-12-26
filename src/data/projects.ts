@@ -19,7 +19,7 @@ export interface ProjectItem {
 }
 
 export const projectsData = {
-  label: '03 / SELECTED WORK',
+  label: '03 / Selected Work',
   heading: "Things I've built.",
   intro:
     'A focused selection of full-stack applications spanning workflow automation, digital publishing and structured learning.',
